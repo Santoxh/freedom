@@ -15,6 +15,20 @@
 
 ---
 
+## Try it
+
+Freedom is live and hosted — no install, no local setup. Open the link above and
+sign in with the demo account below to explore it with sample data already in it:
+
+```
+Email:    silentgame.ff@gmail.com
+Password: 12341234
+```
+
+> Demo account only — pre-loaded with sample trades, not real trading data.
+
+---
+
 ## What it does
 
 Freedom is a trading journal built for prop-firm challenges. Log every trade, see
