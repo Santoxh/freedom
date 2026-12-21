@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://genesis-journal.pages.dev"><img src="https://img.shields.io/badge/live-genesis--journal.pages.dev-2ea043?style=for-the-badge" alt="Live app" /></a>
+  <a href="https://freedomhq.app"><img src="https://img.shields.io/badge/live-freedomhq.app-2ea043?style=for-the-badge" alt="Live app" /></a>
   <img src="https://img.shields.io/badge/status-in%20development-orange?style=for-the-badge" alt="Status: in development" />
   <img src="https://img.shields.io/badge/private%20source-code%20not%20public-red?style=for-the-badge" alt="Private source" />
 </p>
 
 <p align="center">
-  <a href="https://genesis-journal.pages.dev">🔗 Open the live app</a> ·
+  <a href="https://freedomhq.app">🔗 Open the live app</a> ·
   <a href="#try-it">🧪 Try the demo</a> ·
   <a href="#screenshots">🖼 Screenshots</a>
 </p>
@@ -57,7 +57,7 @@ Email:    silentgame.ff@gmail.com
 Password: 12341234
 ```
 
-**[→ genesis-journal.pages.dev](https://genesis-journal.pages.dev)**
+**[→ freedomhq.app](https://freedomhq.app)**
 
 > Demo account — sample trades only, not real trading data.
 
